@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Cafe - 미니멀 카페</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Minimal Cafe</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#menu" class="nav-link">메뉴</a></li>
+                <li><a href="#contact" class="nav-link">연락처</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Minimal Cafe</h1>
+            <p class="hero-subtitle">일상 속 작은 여유를 찾는 공간</p>
+            <a href="#about" class="btn-primary">더 알아보기</a>
+        </div>
+    </section>
+
+    <!-- 브랜드 소개 섹션 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">우리에 대해</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Minimal Cafe는 2020년에 설립된 미니멀 라이프스타일을 추구하는 카페입니다.
+                        복잡함을 덜어내고 본질에 집중하는 공간에서 최고 품질의 커피와 디저트를 제공합니다.
+                    </p>
+                    <p>
+                        우리는 단순함 속에서 발견되는 아름다움을 믿습니다. 
+                        깔끔한 인테리어, 신선한 원두, 그리고 따뜻한 서비스로 
+                        고객들에게 특별한 경험을 선사합니다.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="image.jpg" alt="Minimal Cafe 인테리어" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 메뉴 섹션 -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Menu</h2>
+                <p class="section-subtitle">메뉴</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3 class="category-title">커피</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">에스프레소 (Espresso)</span>
+                                <span class="menu-price">4,000원</span>
+                            </div>
+                            <p class="menu-description">정교한 온도와 압력으로 추출한 깊고 선명한 한 잔의 진미. 풍부한 크레마와 농밀한 바디감을 통해 원두 본연의 향미를 온전히 느낄 수 있는, 카페 소울만의 클래식한 시그니처 에스프레소입니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">카페 라떼 (Caffé Latte)</span>
+                                <span class="menu-price">5,000원</span>
+                            </div>
+                            <p class="menu-description">부드러운 스팀 밀크가 에스프레소와 조화를 이루며 우아한 질감과 은은한 단맛을 선사합니다. 고급 우유의 자연스러운 고소함이 깊은 에스프레소와 어우러져 누구에게나 사랑받는 부드러운 데일리 커피입니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">카푸치노 (Cappuccino)</span>
+                                <span class="menu-price">5,000원</span>
+                            </div>
+                            <p class="menu-description">고운 우유 거품 위에 담긴 진한 에스프레소의 풍미가 입 안 가득 퍼지는 정통 이탈리안 스타일. 첫 모금의 따뜻함과 마지막까지 이어지는 풍부한 향의 여운이 특별한 경험을 선사합니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">콜드 브루 (Cold Brew)</span>
+                                <span class="menu-price">5,500원</span>
+                            </div>
+                            <p class="menu-description">차가운 물로 시간의 정성을 더해 천천히 추출한 커피. 잡미 없이 깔끔하며, 은근하게 퍼지는 단맛과 부드러운 목넘김이 돋보이는 카페 소울의 베스트셀러입니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">바닐라 빈 라떼 (Vanilla Bean Latte)</span>
+                                <span class="menu-price">5,500원</span>
+                            </div>
+                            <p class="menu-description">마다가스카르산 바닐라 빈 시럽을 사용해 깊고 순수한 향을 담아낸 프리미엄 라떼. 실크처럼 부드러운 질감과 고급스러운 단맛이 조화를 이루며, 한 모금마다 따스하고 은은한 여운을 남깁니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">플랫 화이트 (Flat White)</span>
+                                <span class="menu-price">5,500원</span>
+                            </div>
+                            <p class="menu-description">에스프레소와 벨벳 같은 마이크로폼이 정교하게 어우러진 오스트레일리아식 프리미엄 커피. 라떼보다 진하고 카푸치노보다 부드러운 완벽한 밸런스로, 원두의 깊은 풍미를 우아하게 느낄 수 있습니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">모카 시그니처 (Mocha Signature)</span>
+                                <span class="menu-price">6,000원</span>
+                            </div>
+                            <p class="menu-description">스페셜티 초콜릿과 에스프레소가 만들어내는 풍부하고 고급스러운 조합. 진한 카카오의 깊은 풍미와 커피의 산미가 조화를 이루며 디저트 같은 달콤함을 선사합니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">말차 크림 라떼 (Matcha Cream Latte)</span>
+                                <span class="menu-price">6,000원</span>
+                            </div>
+                            <p class="menu-description">선별된 고급 말차의 풍부한 향과 부드러운 크림층을 더해 완성한 프리미엄 음료. 말차 특유의 쌉쌀한 감칠맛과 고소함이 한 잔에 담겨, 커피를 즐기지 않는 분에게도 사랑받는 특별한 선택입니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">허니 브라운 라떼 (Honey Brown Latte)</span>
+                                <span class="menu-price">5,800원</span>
+                            </div>
+                            <p class="menu-description">자연에서 온 천연 벌꿀을 사용해 은은한 달콤함과 고급스러운 향을 더한 시즌 스페셜. 따뜻함과 깊이가 어우러져 편안하지만 품격 있는 한 잔을 완성했습니다.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">오트 크림 콜드 브루 (Oat Cream Cold Brew)</span>
+                                <span class="menu-price">6,500원</span>
+                            </div>
+                            <p class="menu-description">깔끔한 콜드 브루 위에 고급 오트 크림을 부드럽게 얹어 풍미의 층위를 더했습니다. 진한 커피의 깊이, 오트의 고소함, 크림의 부드러움이 완벽히 균형을 이루는 프리미엄 비건 라인 메뉴입니다.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3 class="category-title">디저트</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">치즈케이크</span>
+                                <span class="menu-price">7,000원</span>
+                            </div>
+                            <p class="menu-description">부드럽고 진한 맛</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">초콜릿 케이크</span>
+                                <span class="menu-price">7,500원</span>
+                            </div>
+                            <p class="menu-description">진한 초콜릿의 맛</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">크루아상</span>
+                                <span class="menu-price">4,500원</span>
+                            </div>
+                            <p class="menu-description">바삭하고 고소한 빵</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <span class="menu-name">마카롱 세트</span>
+                                <span class="menu-price">12,000원</span>
+                            </div>
+                            <p class="menu-description">다양한 맛의 마카롱 6개</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 위치 및 연락처 섹션 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-subtitle">연락처 및 위치</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3 class="info-title">위치</h3>
+                        <p class="info-text">서울특별시 강남구 테헤란로 123</p>
+                        <p class="info-text">지하철 2호선 강남역 3번 출구에서 도보 5분</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-title">영업시간</h3>
+                        <p class="info-text">월-금: 08:00 - 22:00</p>
+                        <p class="info-text">토-일: 09:00 - 23:00</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-title">연락처</h3>
+                        <p class="info-text">전화: 02-1234-5678</p>
+                        <p class="info-text">이메일: info@minimalcafe.com</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <p>지도 영역</p>
+                        <p class="map-note">실제 구현 시 지도 API를 연동하세요</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Minimal Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
